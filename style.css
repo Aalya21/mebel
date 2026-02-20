@@ -1,0 +1,254 @@
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Roboto", sans-serif;
+    background: aliceblue;
+    color: #333;
+}
+
+/* ================= HEADER ================= */
+header {
+    background: #fff;
+    padding: 20px 0;
+}
+
+.header-container {
+    max-width: 1250px;
+    margin: 0 auto;
+    padding: 0 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.menu {
+    display: flex;
+    gap: 25px;
+}
+
+/* ================= MAIN ================= */
+.main-container {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+}
+
+.main-container2 {
+    width: 100%;
+    max-width: 1250px;
+    background: #fff;
+    padding: 20px;
+}
+
+/* ================= HERO ================= */
+.hero-section img {
+    width: 100%;
+    display: block;
+}
+
+/* ================= PRODUCTS GRID ================= */
+.products-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin: 80px 0;
+}
+
+.square {
+    position: relative;
+    height: 300px;
+    background-size: cover;
+    background-position: center;
+    display: flex;
+    align-items: flex-end;
+    padding: 25px;
+    color: #fff;
+    border-radius: 6px;
+    overflow: hidden;
+}
+
+.square::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.35);
+}
+
+.square-content {
+    position: relative;
+    z-index: 2;
+}
+
+.wide-left {
+    background-image: url("images/chasi.webp");
+}
+
+.tall-center {
+    background-image: url("images/stylseryi.webp");
+    grid-row: span 2;
+    height: 630px;
+}
+
+.small-right {
+    background-image: url("images/belyechasi.webp");
+}
+
+.bottom-left {
+    background-image: url("images/lampa.webp");
+}
+
+.bottom-right {
+    background-image: url("images/dvakyvshina.webp");
+}
+
+/* ================= FEATURES (фикс текста) ================= */
+.features-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 40px;
+    padding: 80px 20px;
+}
+
+.features-content {
+    max-width: 420px;
+}
+
+.features-title {
+    font-size: 40px;
+    margin-bottom: 15px;
+}
+
+.features-description {
+    font-size: 16px;
+    line-height: 1.7;
+    margin-bottom: 25px;
+    color: #666;
+}
+
+.purchase-btn {
+    display: inline-block;
+    padding: 12px 26px;
+    background: #000;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 25px;
+    font-weight: 700;
+}
+
+.features-products {
+    display: flex;
+    gap: 30px;
+}
+
+.feature-item {
+    width: 260px;
+}
+
+.feature-image img {
+    width: 100%;
+    display: block;
+}
+
+/* ================= NEWSLETTER (главный фикс) ================= */
+.newsletter {
+    width: 100%;
+    padding: 60px 0;
+}
+
+.newsletter-content1 {
+    position: relative;
+    max-width: 900px;
+    margin: 0 auto;
+    background-image: url("images/divan.jpg");
+    background-size: cover;
+    background-position: center 70%; /* показываем диван, не потолок */
+    padding: 70px 60px;
+    border-radius: 10px;
+    overflow: hidden;
+}
+
+/* затемнение для читаемости текста */
+.newsletter-content1::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: rgba(0,0,0,0.35);
+}
+
+.newsletter-content {
+    position: relative;
+    z-index: 2;
+    color: #fff;
+}
+
+.newsletter-content h2 {
+    font-size: 34px;
+    margin-bottom: 20px;
+}
+
+.newsletter-form {
+    display: flex;
+    max-width: 500px;
+}
+
+.newsletter-form input {
+    flex: 1;
+    padding: 14px;
+    border: none;
+    outline: none;
+}
+
+.newsletter-form button {
+    padding: 14px 30px;
+    border: none;
+    background: #ffcc42;
+    font-weight: 700;
+    cursor: pointer;
+}
+
+/* ================= PRODUCTS 3x3 ================= */
+.products-3x3 {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 40px;
+    max-width: 1150px;
+    margin: 80px auto;
+}
+
+.product-img-wrapper {
+    height: 260px;
+    overflow: hidden;
+}
+
+.product-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+/* ================= BUTTON ================= */
+.view-more-btn {
+    display: block;
+    margin: 40px auto;
+    padding: 14px 32px;
+    background: #000;
+    color: #fff;
+    border: none;
+    border-radius: 25px;
+}
+
+/* ================= FOOTER ================= */
+.footer {
+    background: #fff;
+    padding: 25px 40px;
+    display: flex;
+    justify-content: space-between;
+    border-top: 1px solid #ddd;
+}
